@@ -1,0 +1,2 @@
+python-pptx>=1.0.0
+groq>=0.4.0       # optional — for AI-powered slide structuring
